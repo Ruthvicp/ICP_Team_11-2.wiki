@@ -48,3 +48,7 @@ The below snippet explains briefly about using the api
 audio tag is generated once the generate nutrition stats is clicked by the user
 
 ![](https://github.com/Ruthvicp/ICP_Team_11-2/blob/master/ICP3/Documentation/Output_screenshot.JPG)
+
+**6) Find the ICP partner sirisha(class id : 26) git hub link in the below section**
+
+https://github.com/navyaramyasirisha/ICP3/wiki
