@@ -47,6 +47,7 @@ On clicking the logout button, the user is redirected to the login page
 
 ## ICP partner's git hub wiki link is given below
 
+https://github.com/navyaramyasirisha/ICP4/wiki
 
 ## References 
 
