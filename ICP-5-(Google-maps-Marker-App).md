@@ -41,6 +41,7 @@ the address of the current location in text above the marker.
 
 # ICP partner's git hub wiki link is given below
 
+https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/wiki/GOOGLE-MAPS-CURRENT-LOCATION-FINDER
 
 # References
 
