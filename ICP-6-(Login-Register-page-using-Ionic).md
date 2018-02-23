@@ -77,6 +77,7 @@ This can also be deployed on android/ionic lab.
 
 ## ICP partner's Link is given below
 
+https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/wiki
 
 ## References
 
