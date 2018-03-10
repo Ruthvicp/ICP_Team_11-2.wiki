@@ -43,6 +43,8 @@ once the required values are given, then the output is shown as below
 ***
 
 ## ICP Partner Wiki link is at the below location
+https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/wiki/ICP8
+
 
 
 
