@@ -84,6 +84,7 @@ For images on mlab and Db creation, please check the images at https://github.co
 
 ### ICP partner Wiki page is given below
 
+https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/wiki/ICP9
 
 ***
 
