@@ -86,6 +86,11 @@ output
 
 ![](https://github.com/Ruthvicp/ICP_Team_11-2/blob/master/ICP10/Documentation/heroku_output.JPG)
 
+### References
+
+* https://devcenter.heroku.com/articles/heroku-cli#getting-started
+* https://devcenter.heroku.com/articles/heroku-cli#windows
+
 
 
 
