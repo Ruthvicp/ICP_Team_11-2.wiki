@@ -65,13 +65,13 @@ After testing we need to push the code to the remote repository to deploy on to 
 
 * Now commit the code and push to remote repository
 
-![](https://github.com/Ruthvicp/ICP_Team_11-2/blob/master/ICP10/Documentation/git_push.JPG)
-
 * Then create the app in heroku using "heroku create"
 
 The above steps are covered in the below image
 
 ![](https://github.com/Ruthvicp/ICP_Team_11-2/blob/master/ICP10/Documentation/heroku_create.JPG)
+
+![](https://github.com/Ruthvicp/ICP_Team_11-2/blob/master/ICP10/Documentation/git_push.JPG)
 
 Now our application is deployed on the heroku cloud platform and can be accessed in the given URL
 shown when the "heroku create" is run.
