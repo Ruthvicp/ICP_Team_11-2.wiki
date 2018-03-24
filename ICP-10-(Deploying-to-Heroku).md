@@ -33,6 +33,10 @@ After installation you can check the version as shown in the image below
 
 Now the initial setup is ready and we can proceed with the next step.
 
+
+***
+
+
 ### Procedure : 
 
 Create a node js application with any webservice. In this case I have used google charts shown in the code snippet below
@@ -86,7 +90,14 @@ output
 
 ![](https://github.com/Ruthvicp/ICP_Team_11-2/blob/master/ICP10/Documentation/heroku_output.JPG)
 
-### References
+
+***
+
+
+### ICP partner Sirisha Wiki page : 
+https://github.com/navyaramyasirisha/ICP_ASSIGNMENTS/wiki/ICP-10
+
+### References : 
 
 * https://devcenter.heroku.com/articles/heroku-cli#getting-started
 * https://devcenter.heroku.com/articles/heroku-cli#windows
